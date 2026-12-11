@@ -1,0 +1,26 @@
+[
+  {
+    "sha256": "41EB5742262726EA41EB2C28DD44DC27527E608494C7B66B47AB22A2846D677C",
+    "path": "bridge/workbuddy-bridge.mjs"
+  },
+  {
+    "sha256": "AE5887BCD66BBA7DF4B2797C110316B8CFF08B0550D6DB43D8208A883ECCA3D6",
+    "path": "bridge/miora-video.mjs"
+  },
+  {
+    "sha256": "6DF6F4D5A882B7255DB80F91299FE477CA81E6D52B6ACFC0234F3A4AFB133BAF",
+    "path": "bridge/miora-image.mjs"
+  },
+  {
+    "sha256": "92106D3D6E8C9B7208BD793C1E7E60B57D04F960378691BD52CBAA33714FD4E8",
+    "path": "bridge/miora-media-core.mjs"
+  },
+  {
+    "sha256": "8EE9C63BABBD3451BE496EB05DF959C9D32EF247924D070A1086D0275436BF62",
+    "path": "bridge/wait-drain.mjs"
+  },
+  {
+    "sha256": "337869F258A434C8D218511F8B88B2EF00A87AD0E6FB90A0ABD27704251E9FC8",
+    "path": "bridge/promotions.mjs"
+  }
+]

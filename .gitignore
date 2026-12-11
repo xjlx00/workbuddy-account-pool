@@ -1,0 +1,4 @@
+.data/
+.verification/
+node_modules/
+*.log
